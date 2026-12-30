@@ -595,9 +595,16 @@ $adb = 'D:\QingXuDev\android-sdk\platform-tools\adb.exe'
 
 - 仓库：`https://github.com/Jinli66/qingxu-android`
 - 默认分支：`main`
-- 标签/Release：`v1.0.0`（泰提斯·轻序 1.0.0）
-- Release 附件：`泰提斯·轻序-v1.0.0.apk`（另附 `SHA256.txt`、`操作文档-Android通用.md`、`轻序-专属操作手册.md` 如已上传）
+- 标签/Release：`v1.0.0`（泰提斯·轻序 v1.0.0）
+- Release 页面：`https://github.com/Jinli66/qingxu-android/releases/tag/v1.0.0`
+- Release 附件：
+  - `QingXu-v1.0.0.apk`：`https://github.com/Jinli66/qingxu-android/releases/download/v1.0.0/QingXu-v1.0.0.apk`（14,272,547 字节，SHA-256 `32B1ED07F43AB1582F93ACC40F1E3B41AEDE2E9EA8FAEFCF49C301798DD46AD6`）
+  - `Handbook.md`：正式合并版《开发与维护手册》（通用经验 + 轻序专属规则）
+  - `SHA256.txt`
+  - `Android-Development-Guide.md`
+  - `QingXu-Project-Guide.md`
 - 上传内容：工程源码（不含 `.gradle`、`build`、`local.properties`、临时截图/缓存）、文档、Release APK。
+- 仓库文档导航：`README.md`（项目介绍与截图预览）、`docs/HANDBOOK.md`（合并版主文档）、`docs/操作文档-Android通用.md` 与 `docs/轻序-专属操作手册.md`（面向 AI 的拆分版）。
 - 本地文档分工：
   - 全局通用：`D:\DeskBox\其他\APP\操作文档-Android通用.md`
   - 轻序专属：`D:\QingXuAndroid\docs\轻序-专属操作手册.md`（工作区副本 `D:\DeskBox\其他\APP\操作文档-轻序专属.md` 同步）
